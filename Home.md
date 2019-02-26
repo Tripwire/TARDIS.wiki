@@ -1,1 +1,1 @@
-Welcome to the TARDIS wiki! BY: MOHAMMED ISRAIL
+Welcome to Tripwire TARDIS
